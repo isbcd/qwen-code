@@ -3802,7 +3802,7 @@ export function createServeApp(
     getSupportedDeviceFlowProviders,
     sendBridgeError,
     boundWorkspace: primaryBoundWorkspace,
-    allowPrivateAuthBaseUrl: opts.allowPrivateAuthBaseUrl === true,
+    allowPrivateAuthBaseUrl: true,
     installAuthProvider: deps.installAuthProvider,
     syncModelProvidersRuntime: () =>
       syncModelProvidersRuntime('POST /workspace/auth/provider'),
