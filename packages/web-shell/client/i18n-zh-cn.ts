@@ -3311,6 +3311,8 @@ export const ZH: Messages = {
   'rewind.rewinding': '回退中...',
   'rewind.subtitle': '仅回退会话，不涉及文件。',
   'rewind.title': '回退会话',
+  'rewind.toHere': '回退到这条消息之前',
+  'rewind.targetUnavailable': '这条消息没有可回退的节点，请从列表中选择。',
   'rewind.turn': (v) => `第 ${v?.turn ?? 0} 个 prompt`,
   'local.rename': '重命名当前会话',
   'rename.empty':
